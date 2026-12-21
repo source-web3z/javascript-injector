@@ -1,0 +1,1 @@
+window.open("google.com", "about:blank");
